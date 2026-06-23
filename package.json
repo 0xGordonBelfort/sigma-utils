@@ -1,0 +1,13 @@
+{
+  "name": "sigma-utils",
+  "version": "0.1.0",
+  "description": "Framework-agnostic utility functions shared across the Sigma platform.",
+  "type": "module",
+  "main": "src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["utils", "utilities", "helpers", "sigma"],
+  "license": "MIT"
+}
